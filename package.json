@@ -1,0 +1,18 @@
+{
+  "name": "nimbuslab-iaas-console",
+  "version": "1.0.0",
+  "description": "NimbusLab - Mini IaaS Cloud Management Console (Cloud Hackathon 2026 | Problem 1)",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "start:backend": "npm --prefix backend start",
+    "build:frontend": "npm --prefix frontend run build",
+    "seed": "npm --prefix backend run seed",
+    "test": "npm --prefix backend test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
