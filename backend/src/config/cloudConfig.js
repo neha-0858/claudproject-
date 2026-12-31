@@ -108,7 +108,7 @@ const cloudConfig = Object.freeze({
 
   // Hackathon metadata (overridable via environment variables)
   meta: Object.freeze({
-    rollNo: process.env.ROLL_NO || 'YOUR_ROLL_NUMBER',
+    rollNo: process.env.ROLL_NO || '2500320100763',
     commit:
       process.env.GIT_COMMIT ||
       process.env.RENDER_GIT_COMMIT ||

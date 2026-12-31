@@ -22,7 +22,7 @@ services:
       - key: CORS_ORIGIN
         sync: false
       - key: ROLL_NO
-        sync: false
+        value: "2500320100763"
       - key: ADMIN_EMAIL
         value: admin@nimbuslab.edu
       - key: ADMIN_PASSWORD

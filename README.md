@@ -9,8 +9,8 @@
 | Field | Details |
 | :--- | :--- |
 | **Project Name** | NimbusLab – Mini IaaS Cloud Management Console |
-| **Student Name** | `[YOUR_NAME]` |
-| **Roll Number** | `[YOUR_ROLL_NUMBER]` |
+| **Student Name** | Neha Kumari |
+| **Roll Number** | `2500320100763` |
 | **Institution** | ABES Engineering College (Cloud Hackathon 2026) |
 | **Problem Chosen** | Problem 1 — Mini IaaS Console |
 | **One-Line Summary** | Simulated IaaS console managing VMs, host placement, live migration, and usage-based billing. *(12 words)* |
